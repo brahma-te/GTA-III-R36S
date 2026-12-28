@@ -1,0 +1,1704 @@
+{
+  "appid": "12100",
+  "archive": [
+    "https://github.com/PortsMaster-MV/PortMaster-MV-New/releases/download/2025-10-07_1242/gta3.zip",
+    6771563,
+    "bac3659249adf50616b262c879ae683c72a9fd1b006205f4bfefe0603aad0f5a"
+  ],
+  "data": {
+    "TEXT/american.gxt": [
+      218592,
+      "ce5701f02650b9a8cfa15d3d90f3ebe48aafc5c2005fda30fb437815524ab102"
+    ],
+    "TEXT/english.gxt": [
+      204494,
+      "1c19cc7cabedcf3c3f43877d50d486fb3f58598045db18edcae771275151c501"
+    ],
+    "TEXT/french.gxt": [
+      244510,
+      "f6cbfe84beabf39fc4108e07f0abebc2a6330077a7c4e3c696a550b644c611c9"
+    ],
+    "TEXT/german.gxt": [
+      240454,
+      "abd4aecc6c84e2d37d06339d365f628fc35390ace1bd093c290b631983d34a1d"
+    ],
+    "TEXT/italian.gxt": [
+      239928,
+      "e0b3250474e0dd2065c7f5fd5ea080e579ce087bbab32c929fa546e593e6468d"
+    ],
+    "TEXT/spanish.gxt": [
+      246104,
+      "a5af51bcc3bd210474877e8a031fdfe735bb52e2d94aaf626c6d0b7b52b2ff5c"
+    ],
+    "anim/cuts.dir": [
+      9216,
+      "0160c3ba5d2c88994738124c53cf80cdbf428d6a8905ea922f641986bb17053b"
+    ],
+    "anim/cuts.img": [
+      43634688,
+      "03e108f2ca853f8655b31f5481c2115a8f5b2bf4536c0b779eee42e54f1f350a"
+    ],
+    "anim/gta3.ini": [
+      10,
+      "bd03fd541c1520f1bf34743052235a200ed87b34451801c772f7762b023ba81a"
+    ],
+    "anim/ped.ifp": [
+      2049400,
+      "579b86445956dee767827aa1ec662365a7fa36a98bda2837b11b157013679f91"
+    ],
+    "audio/A1_a.wav": [
+      8252,
+      "846bdfe272a7b9ed288d4915d810c6b11da1b5d266e8c88635b703c1bd01df4f"
+    ],
+    "audio/AMMU_A.wav": [
+      8764,
+      "a19eebcff2398d7a8e481f99a7b5d695692a2ba21fb2ea158802479891c3478a"
+    ],
+    "audio/AMMU_C.wav": [
+      15676,
+      "3763927b4b4a011ed280e54bf33ddaad7fc34576eaefba419435e21ad382ef32"
+    ],
+    "audio/AMMU_b.wav": [
+      7996,
+      "a6dd52ed850e1f246fe3f8cec11fc2cac1fa1b4aaa9700921271d17a2b41030b"
+    ],
+    "audio/BET.mp3": [
+      591122,
+      "c21823d471786421499eeec59253ed6762c50eedd484a45975fd7d8f3896e4cf"
+    ],
+    "audio/CHAT.wav": [
+      112280636,
+      "297b55f6a0fff72dc0a06f73f43733c6a8dab89a0f509a4eb9f0764d49c828ed"
+    ],
+    "audio/CLASS.wav": [
+      39846972,
+      "9ca54b02c65a2dc15e0cbc3773fa744b56d726d6879707202ab572399d84c63f"
+    ],
+    "audio/COMopen.wav": [
+      547900,
+      "2ab2bb43aa73ba044ba89c8e53ebd14fe510f4581712dfed1798dda058527b3e"
+    ],
+    "audio/City.wav": [
+      19346492,
+      "3fa06ecaa0bb737b13fe00ee5c5123973172c79d5c452957ae00e7f0eade5fdd"
+    ],
+    "audio/END.mp3": [
+      8596295,
+      "730dbb34196265b1dbfd391f0c890321744ce98a0a27b480211f0baf2a4914a4"
+    ],
+    "audio/FLASH.wav": [
+      36281404,
+      "f8bdfcdc0833cf10a6c1152e60d36d506337a92e1dc1d752842f36065d3ab643"
+    ],
+    "audio/GAME.wav": [
+      41803836,
+      "0432323161a6e0cefefe029055adef57ab2970e97ed608f49b9ef5b865abf091"
+    ],
+    "audio/HEAD.wav": [
+      45304004,
+      "f4f8dcf24bc6d2b8761d57180ea52d1d89e19904d96644df575b0da0708ae25e"
+    ],
+    "audio/JB.mp3": [
+      1809891,
+      "319fbb55564d1c2b7963aa9eb313eeb5581099a3e2a39babf618af943d854ea3"
+    ],
+    "audio/K3_A.wav": [
+      11836,
+      "68115628f3f1d3cd92d2e6c4e255dd2f437bf88bbf09083ef6ac9297e2a4f55b"
+    ],
+    "audio/KJAH.wav": [
+      36886588,
+      "23cecac9efd819355b3f4624c78344019ef2f34d96fb7c5d8a802dad692fc88b"
+    ],
+    "audio/LIPS.wav": [
+      38895812,
+      "3984e47affdb363cd4391fd776cdb62d624d23c4a9f346e12bf96c878a5a6101"
+    ],
+    "audio/MSX.wav": [
+      48354364,
+      "aa74331143be72e3e53dbe6aa18b12287fdbf9a74afb69f1e2ddf8cfe9c31f60"
+    ],
+    "audio/Miscom.wav": [
+      428092,
+      "5e03d2cbebac434ae862393b5fb3c495763714e8d889c7a706b5b87346640697"
+    ],
+    "audio/RISE.wav": [
+      50536508,
+      "cb3eb5cbef8038be76e4e036a6a4149a22b6f8d45eec32013812924f5ccd48ed"
+    ],
+    "audio/SUBopen.wav": [
+      543912,
+      "8bdd283b5c27d603eb0ba80b5ebe4eca81e0f03dc89105e6a70280be426dfc80"
+    ],
+    "audio/Water.wav": [
+      20380732,
+      "554b6c5e8db581b1a544c42cba7c18628b0b6ae3aa4a4bc0573566384a5ff830"
+    ],
+    "audio/YD2_A.wav": [
+      39484,
+      "0b64d4cd12a977c0519549a0b1b6ac09f86df6dce951fe396338997590d2e327"
+    ],
+    "audio/a1_sso.wav": [
+      1921174,
+      "47f2af93da1a907318ba4488124a3896af1386d0531f213735e21c71ae2b83d9"
+    ],
+    "audio/a2_pp.wav": [
+      874646,
+      "49330ce7fca78ef707259994921f39f5e27f71669c1085703a02edcb9a3df106"
+    ],
+    "audio/a3_a.wav": [
+      51200,
+      "d2283225cc025c48f0cb19f4a89b42976e56787a4228f556b26912969870fc0c"
+    ],
+    "audio/a3_ss.wav": [
+      1802390,
+      "14c6d1a68a1e51e0dac065784a9d20b26683b9679591c9dc6d591294c71cb7d5"
+    ],
+    "audio/a4_a.wav": [
+      12604,
+      "bc2b85dc98facf6e596d0daf54c8e9aaac251ef8f70b770f1ebbf518222b3687"
+    ],
+    "audio/a4_b.wav": [
+      12604,
+      "0af65c3396b972a59421ea966daa16bb18e4d2f9691da369b4737ec57ca5a906"
+    ],
+    "audio/a4_c.wav": [
+      13372,
+      "9202db8306754eb47f1cd04831fc8c724c3cb0f3f25d24b623e6a4381942e334"
+    ],
+    "audio/a4_d.wav": [
+      13116,
+      "e4de589c62f29fccdd3139eafb3ce970ff8ba9445c33e6f087e5c88ef8b675e4"
+    ],
+    "audio/a4_pdr.wav": [
+      1392790,
+      "9a331dfc8239f8f42a1aa15c5bf0b25e92e731c23f76297473a2674d98779915"
+    ],
+    "audio/a5_a.wav": [
+      78704,
+      "90e3e312ebf3bccf2f252737dce589ad86d3c46186f28bec1a92d8e592093810"
+    ],
+    "audio/a5_k2ft.wav": [
+      858262,
+      "18e7dc9ffae211ca4ad1342e9d267597ddfb8213d8f585f6922fb5ce4052013b"
+    ],
+    "audio/a6_bait.wav": [
+      1403030,
+      "b8ee4ac66659369bf680ee8428cc6b1d4ec1223fa04fb9eefbdf8ef1cffadff7"
+    ],
+    "audio/a7_etg.wav": [
+      1372310,
+      "68e840158ecf4e565a7a7d8119ec2a777b3dce8f69425f928dee13ecc6b1fae0"
+    ],
+    "audio/a8_ps.wav": [
+      1953852,
+      "8ba2d7cdd914e047b3fce682c7ae21d4d077800ed0d59b11fbcb88c1c0b82219"
+    ],
+    "audio/a9_asd.wav": [
+      616508,
+      "a9b77ff0a0b459a150d5a29b9279ee3898e29b8bb22a70085ad49ba028db4b65"
+    ],
+    "audio/c1_tex.mp3": [
+      1043772,
+      "6d2f9fe15be6682b8644320f7ce258480a0179b1f21167163e7e787ef5a618d2"
+    ],
+    "audio/cat1.wav": [
+      11580,
+      "4995709f521b224f56e2b10cd366432b6f29271bdbad771cc1e62a9619fba87d"
+    ],
+    "audio/d1_stog.mp3": [
+      737408,
+      "1926a4ef6cb11da12565ed9d15cd1f01abe2d1598968da05c5af212887320153"
+    ],
+    "audio/d2_kk.mp3": [
+      685163,
+      "63587200e1a8224c674977861a69fd308c4002133d665810546430500f0ddaff"
+    ],
+    "audio/d3_ado.mp3": [
+      430208,
+      "bb3e2c94ded5109c7e926855dd2fea7d52cf998f583a1e5181ce6272f4dfbec3"
+    ],
+    "audio/d4_gta.mp3": [
+      444837,
+      "f276e255f2455bd73f2c2c3e7a1a131bb89533808319b468838fe568b0dbec38"
+    ],
+    "audio/d4_gta2.mp3": [
+      1415756,
+      "059fa90db23158470f63dc5d667f558dab77d973d5cdca686b71f3497d6006ae"
+    ],
+    "audio/d5_es.mp3": [
+      305656,
+      "89864c8e303361beb00595d7920533f4f6029723cd39f8274196fc70d38a7ace"
+    ],
+    "audio/d6_sts.mp3": [
+      323210,
+      "83ba1000885faa474f6a8b967c2affe7580db81ad76b06b5ecba39ab5fd6322b"
+    ],
+    "audio/d7_mld.mp3": [
+      268040,
+      "d30da1615c61acf5673c82787bbb3dce31e9af4394c8d51975d8394f30ff6c84"
+    ],
+    "audio/door_1.wav": [
+      12348,
+      "e7b1ebfa3bc2797304d63e578dc9c44448fa4a64ce6d99ef822afd5668965d74"
+    ],
+    "audio/door_2.wav": [
+      6716,
+      "27aecd7fd43670e675967655092a0cc743c14486891fea7647380ebe4816fbed"
+    ],
+    "audio/door_3.wav": [
+      24124,
+      "ce9f941d1e0446043ea602468b5cc77813be9c086263ca160f3ef6c90373c624"
+    ],
+    "audio/door_4.wav": [
+      22332,
+      "cff52b3578d870c873c8c3bdfc8ecb2c6bd1311f5f90059455f22a1032ad9e9d"
+    ],
+    "audio/door_5.wav": [
+      572,
+      "6f2dbd6396acea45a29969717db1c2493e2f24a305a4b9dc63cf05e494ca5fbb"
+    ],
+    "audio/door_6.wav": [
+      572,
+      "6f2dbd6396acea45a29969717db1c2493e2f24a305a4b9dc63cf05e494ca5fbb"
+    ],
+    "audio/el3_a.wav": [
+      64142,
+      "bf690387f60f58965967a04fa15d210768c041e8d8131906cf52144df30aca9a"
+    ],
+    "audio/el_ph1.mp3": [
+      355393,
+      "834f42a45db31702e95872485cde64bfb2382e7e37208f4c64d6334c309789e4"
+    ],
+    "audio/el_ph2.mp3": [
+      576912,
+      "21cb8d5bedd1300929c50ebd69a84573461953ec793a518b660257faea345a80"
+    ],
+    "audio/el_ph3.mp3": [
+      576076,
+      "3f33eecb8b64e2613814763a578a4d4f530dfc17d93428c8718d7ca5387fdebc"
+    ],
+    "audio/el_ph4.mp3": [
+      448598,
+      "08c19bdc2f63876b8ae8631ab806c1780110ae745744700471c64331c2a794a7"
+    ],
+    "audio/h5_a.wav": [
+      33340,
+      "6c602f7b1361c1803da04969f410d7222d40db521c677cde9e0bb2eb3376dda0"
+    ],
+    "audio/h5_b.wav": [
+      13628,
+      "9e7382692f59763cb11453195f42f91f87f3a333edc9bd31cbcbfaea0d2c741d"
+    ],
+    "audio/h5_c.wav": [
+      10556,
+      "e0ab5c2775c45cb5139ed6f76b3f86f8baaf9003774e4d0918282aa50d3a77e0"
+    ],
+    "audio/hd_ph1.mp3": [
+      511292,
+      "9890e12b4918533b0652c41b73eb8a9c9f9c32809cd1d00dea6057251792c6f4"
+    ],
+    "audio/hd_ph2.mp3": [
+      270966,
+      "9c56079e34095770aebabd56aa03a3dc0155bf3bd33dcf0a06f2bf2bcd03b058"
+    ],
+    "audio/hd_ph3.mp3": [
+      372112,
+      "7159a38d01ecd008141c34ae85eb86d61401f301270f17a9722f29c327ded618"
+    ],
+    "audio/hd_ph4.mp3": [
+      354557,
+      "dca0f120f9a8a39fa866176b14c83df944fd3c7ff709d95958b7ecddd4d39978"
+    ],
+    "audio/hd_ph5.mp3": [
+      354557,
+      "70ff38c650879adb73cee3932e4e7bd119b27ff949ca1b79dac00393f6a55ad3"
+    ],
+    "audio/j0_dm2.mp3": [
+      458211,
+      "90c1f531b3dbd69b40bdf4b2ef3dfde07c9073fe18a8d1f536cd792904b073d4"
+    ],
+    "audio/j1_lfl.mp3": [
+      508366,
+      "5f80f48220656bdab5a7ebeb98043f03b84af1f7553d23ee666a4730bcbe472f"
+    ],
+    "audio/j2_kcl.mp3": [
+      524249,
+      "ae2db743779f1f6655cf5548b01396e7de8ca7b884bdb124daa1d8acd590d8a5"
+    ],
+    "audio/j3_vh.mp3": [
+      454868,
+      "0ae2aa1ffd7f13d69be882c6c8f9061ffb0d6e74b1077ae347f1473e1342c490"
+    ],
+    "audio/j4_a.wav": [
+      15164,
+      "0711f65ab0dbb0ddafc896d4b0508f136f5b5a05ae40915519eada030e417e06"
+    ],
+    "audio/j4_b.wav": [
+      19772,
+      "5bef11ba7feff09548d93d115a8a5893ce9b85e390c8eb78491fb5612cc0ed6b"
+    ],
+    "audio/j4_c.wav": [
+      17980,
+      "70b50b41a94b6f6b96f2b26db820972d42817f115189a0f561ad320eecc2175f"
+    ],
+    "audio/j4_d.wav": [
+      24892,
+      "9feb6a8924aef7eca37df1445a50fb2d9ae18ec09d91dd00de47d1884fb2ecc1"
+    ],
+    "audio/j4_e.wav": [
+      14908,
+      "5f7edd17f8805f9b83d29cb45498335336fda27143685debbc4725bd43d0bf1a"
+    ],
+    "audio/j4_eth.mp3": [
+      398861,
+      "ec554fa28a49fb83716d1de57a77702afae78d293b03b83827cf8c107bbd5ac7"
+    ],
+    "audio/j4_f.wav": [
+      10812,
+      "dbb609eccc63fd1dc92e46734d48cf36238c07d79adc7a727992f77717ccf2ea"
+    ],
+    "audio/j4t_1.wav": [
+      30268,
+      "7ed00dcb23a54d66c717b80bac0fd289dfc2f66a41e01282eae3d83c68ff6683"
+    ],
+    "audio/j4t_2.wav": [
+      14908,
+      "bd0da1ee07d287ccd9521c09abdb8f9880f9aaa40954f078f11f73a6f5ec4f14"
+    ],
+    "audio/j4t_3.wav": [
+      14140,
+      "71ceb72a917e85334e643cb2eaf95a7304dd6a0d35591b2acedd87d82a74533d"
+    ],
+    "audio/j4t_4.wav": [
+      9532,
+      "a71a825ad580b4db4cd4f26039407815977818d60f8fca0193b792aaa5372746"
+    ],
+    "audio/j5_dst.mp3": [
+      353304,
+      "466273fb4083a69f0cd6d7a05c6800b6eb8c784b6ac90379eab99c592a4ad2a2"
+    ],
+    "audio/j6_1.wav": [
+      23868,
+      "ee6971a4fff361ad34466d43825ecc10bbde9ae0d4ad59b2d9a826014056e4d5"
+    ],
+    "audio/j6_a.wav": [
+      10044,
+      "11dc2916cc59a03ebb2b8116118a9de9d85b78249a2b0088cdd39bbafe1412c0"
+    ],
+    "audio/j6_b.wav": [
+      12092,
+      "05a51f89beeb8b1090ee119e7cdf4c91a4ee84a037f29c9506043c75876b501b"
+    ],
+    "audio/j6_c.wav": [
+      3900,
+      "15dbd8e85a555d622313e8f973b726d02ef1bca474a0ba519f8e32d7a5d21264"
+    ],
+    "audio/j6_d.wav": [
+      63906,
+      "85c4b4dd8b1ddf9e65f667dccaa8f806b955dae1438a87c84227d41f54b6e644"
+    ],
+    "audio/j6_tbj.mp3": [
+      364170,
+      "9b518632d8668909e0f943d05bcd2a4bf482f7fea9d3f634877bbd9621db1cca"
+    ],
+    "audio/k1_a.wav": [
+      56972,
+      "0ffb7f22bc7932cee67b76f45d7961e4e645cd8ead716a50ef04a728ae4415cf"
+    ],
+    "audio/k1_b.wav": [
+      9788,
+      "2b51f658f6dbf4a221b3797d17724521113dea6d794e6e5f00dd6208592bedbf"
+    ],
+    "audio/k1_kbo.mp3": [
+      535534,
+      "a5c1161947dc6e485305c1ad13f5aaae89e4d233a74a3b4e73aa64d2e70ecb09"
+    ],
+    "audio/k2_gis.mp3": [
+      658832,
+      "b3dd71311f99a7195f5e7ab054508603a6bc28be60d9ba8c9d4f23a101250e6c"
+    ],
+    "audio/k3_ds.mp3": [
+      418505,
+      "d911b9a65a3d17c2af1a0636041137a7b41688509dc4d267a353fe180d4a2519"
+    ],
+    "audio/k4_shi.mp3": [
+      324046,
+      "ca5ef8697ccb7ba1dadcdd2f2c5dd98cfd63d6803b64835a8ec351beb9ce4b0c"
+    ],
+    "audio/k4_shi2.mp3": [
+      214123,
+      "6ffe8a8fc8d9a12e3f50b710f998a3d93ec88e807f5118ad255557c6b721a3c6"
+    ],
+    "audio/k5_sd.mp3": [
+      565627,
+      "2334c05ce863f3d16792f382a111be41d311f66ba216d00dd1779a1f94d5138b"
+    ],
+    "audio/l1_lg.mp3": [
+      1051713,
+      "bce66cb8a0d75073fbe6426ae0a7c2f9ca3f141d2991f2e35d7e2a9efbb1a37b"
+    ],
+    "audio/l2_a.wav": [
+      31548,
+      "6d46b261fc04f12b203dd842b2809a24329f0b83270121ac97a086072c90ef09"
+    ],
+    "audio/l2_dsb.mp3": [
+      540549,
+      "18ee6b9382a6f6dbe4c7966c82f6a0795fa0b754e8f8616e7bf3db543e9c5c5b"
+    ],
+    "audio/l3_dm.mp3": [
+      483289,
+      "b6f7890dd4b7067db00450d733edf11f8c904a7248c5899cd33c684d522de7ca"
+    ],
+    "audio/l4_pap.mp3": [
+      365842,
+      "00f5eb8c3a85ce3cd15d700310405c693175bf413acaa150ceaf72296f76a326"
+    ],
+    "audio/l5_tfb.mp3": [
+      448598,
+      "293fae87f6d70361a062a5cc717c348cbec74360d609aa0d9deba587e97d78f6"
+    ],
+    "audio/lib_a.wav": [
+      20540,
+      "1d523a79f2712f0eb8c3c52b09e45f863d55d7febf7b826e0cae926a6d9d1500"
+    ],
+    "audio/lib_a1.wav": [
+      17724,
+      "b4adfa30de46d81205d45bee29fbfa07812dad115bb6d0061febbeed3409664b"
+    ],
+    "audio/lib_a2.wav": [
+      14908,
+      "dc13e26b62c6e0a8cd7567b2645610acdf13a237f98872493956239342c339a0"
+    ],
+    "audio/lib_b.wav": [
+      39228,
+      "718f8abb52b376e4771682fe82e632ddff5b41feb8f07cfad2af95e01bea0e2e"
+    ],
+    "audio/lib_c.wav": [
+      17468,
+      "c9975a6bdeb71a9dd3a93faa204ee21374179f07388241e997d708c8b2d3c04f"
+    ],
+    "audio/lib_d.wav": [
+      7996,
+      "8a04011f49b7ff45b22572671e136f087423b2c26336017312017b5e58927db4"
+    ],
+    "audio/lo2_a.wav": [
+      73522,
+      "6373c7e043880b71975988437335a0291f1e041a3f78b15fa23b06e00930cbaf"
+    ],
+    "audio/lo6_a.wav": [
+      95132,
+      "6fc6273fee1d75266ee347b8757bbddc165220e4761647d13c23cbc1b673d5be"
+    ],
+    "audio/mf1_a.wav": [
+      23356,
+      "856de93a718c9f138f1ef449ff21d8da65c239f51ffc6064898c6d2dbf1a0846"
+    ],
+    "audio/mf2_a.wav": [
+      24380,
+      "4012d30be8f6e988f8a1bfd152f01bfc73c84955586b0f24722e11f2686791f1"
+    ],
+    "audio/mf3_a.wav": [
+      26428,
+      "d2e44a7b196c5789a7d8dfa8636ac1633873ccd6497edbe4bb809dbc31cf09e0"
+    ],
+    "audio/mf3_b.wav": [
+      27964,
+      "b60397749ec2c7bc1e813d40b1106454c0f45f6d420fb4b0106cc230ecd85083"
+    ],
+    "audio/mf3_b1.wav": [
+      11836,
+      "e4c08725d2bffcb08e14911ca15b053d2abda311dde8e08a7a34ad5fa5036fa2"
+    ],
+    "audio/mf3_c.wav": [
+      32060,
+      "12c76bf25439bb3656d451c267a391cb09c9e08b2f552beb5c1133bb03828560"
+    ],
+    "audio/mf4_a.wav": [
+      13884,
+      "0b30bd40596c11ae35632efa4becc62e158560d7d280b4bae61946a7d15a292a"
+    ],
+    "audio/mf4_b.wav": [
+      28220,
+      "e7c7d61c6b03cda7163d239df7143eabb16f57176b307401d9faf3cde0a207a2"
+    ],
+    "audio/mf4_c.wav": [
+      16444,
+      "1e8e15681d11a31f9ffad44e0fcdeb5a214f4c67ce12ebc6ed146c5b31f80f40"
+    ],
+    "audio/mt_ph1.mp3": [
+      437313,
+      "65e827417b03e9c432ef64f8a2f91a183f1b2d3c40d7b82f4c75a0da1a8ff6a7"
+    ],
+    "audio/mt_ph2.mp3": [
+      432298,
+      "d5af5e1d27bcf9fc3a305766d83eb27fbe46872436baa6ee8f398aeb60e7d06c"
+    ],
+    "audio/mt_ph3.mp3": [
+      321121,
+      "09074bdc753dc84e5e305feff0e2d1d7dde7e1a67befaaf5f40df2dcf1eeb836"
+    ],
+    "audio/mt_ph4.mp3": [
+      320703,
+      "81b3b6dfed56401b9bf43ac15dfb059020bb20acadcff1d6107de0a086d22314"
+    ],
+    "audio/police.wav": [
+      31898684,
+      "e609724f7f2f19ef33d42218e41e1041b62cdfd62d95e8c78ed5443528bfeb37"
+    ],
+    "audio/r0_pdr2.mp3": [
+      588197,
+      "0cc0b48b15dd6908765e800299f0656c363f0ff938795098c550722322ae9fec"
+    ],
+    "audio/r1_a.wav": [
+      60106,
+      "78d22c933a62a6128ec350b5be930444451aa0f96537b9396eef40ecabaee66f"
+    ],
+    "audio/r1_sw.mp3": [
+      356229,
+      "cd083d4b8dfa8f8349d5d82697b6a34853e7333b2bb670b96a09072bdec83172"
+    ],
+    "audio/r2_a.wav": [
+      14908,
+      "271b2ae92b985c9ce95cf7a1fffeb91fed2cf42f3660139235ef6a13ae69606e"
+    ],
+    "audio/r2_ap.mp3": [
+      636262,
+      "0e31a3ccf77a3cae840ef006bd29ce47b5c02433ea7601ab53c83c955c067665"
+    ],
+    "audio/r2_b.wav": [
+      21052,
+      "e2afe09ac14b8b8b98fcadff30a06242e088b6badfc67ff9053533022892a53a"
+    ],
+    "audio/r2_c.wav": [
+      17212,
+      "f3e4508839a559af6d1f092acdede59a73eba3bd16a974ae196d1b64322e0c15"
+    ],
+    "audio/r2_d.wav": [
+      7740,
+      "445c796599a8e6a4851e9be5065a885a4ef8c3916cdbf6a3649a85369dfce3a7"
+    ],
+    "audio/r2_e.wav": [
+      15676,
+      "5511d3e98482ab9442ad0c99f66ac0c08e51bca6189c8fe035cd259a4edf9264"
+    ],
+    "audio/r2_f.wav": [
+      22844,
+      "c5caebe54980f297ce9fd5c26639b97c61f02367e8897a05cf8a2fd9a721a308"
+    ],
+    "audio/r2_g.wav": [
+      32316,
+      "26ed56b7c4f0397630941c96ab6e7d7fbab9624a6a0a49c42f71fd0fc3317c6d"
+    ],
+    "audio/r2_h.wav": [
+      13884,
+      "0b142149af3a9f2d513ca3812790e1448ac4fd7ee46c601009134a6ea6a2dc41"
+    ],
+    "audio/r3_ed.mp3": [
+      699792,
+      "bb3aabf2799768616b3570285fd7d034e19cb8603180ca5d04ae0ea71bdbd748"
+    ],
+    "audio/r4_gf.mp3": [
+      345362,
+      "cb5548b0a455e39d2a3b0d69db71c66853bf5314e6e1f6d3d42c3c17e4be10df"
+    ],
+    "audio/r5_a.wav": [
+      74828,
+      "2a2fec81e85d2374221eaca66c21d6fb183a43fe05e6fe2370de087e7795ab97"
+    ],
+    "audio/r5_pb.mp3": [
+      325718,
+      "9fd0877c1c3e8183a15c33844ea9992c17346a3200f354f968297db9058dbdec"
+    ],
+    "audio/r6_a.wav": [
+      6716,
+      "e39c0497cbc4a5e427684d13fcb75eac4c576e48daf1a05dd359782fb5292102"
+    ],
+    "audio/r6_a1.wav": [
+      18748,
+      "4ec94befb280f4e88ff0ca7ad12fd6863d257d7bb06fb845c379495f945bb2f9"
+    ],
+    "audio/r6_b.wav": [
+      4668,
+      "754b4da409938dfb6f4f3160f65605907383280fd3618eba790ffdcb485a9943"
+    ],
+    "audio/r6_mm.mp3": [
+      375037,
+      "ac0e20cfbd8d392587b83fd6d84fedadc114d0356b2fdec2dc611fc32b8acd49"
+    ],
+    "audio/s0_mas.mp3": [
+      766665,
+      "edb66e97864469169ebc36e1b44e2d404431d9d70db6ce7ec75dca8b778c6c0b"
+    ],
+    "audio/s1_a.wav": [
+      17980,
+      "5fc48ad97638a04a012195909e89d59d8cb9e29a7f623a652b7f1e7b0fb6b5ce"
+    ],
+    "audio/s1_a1.wav": [
+      23356,
+      "cd310916bd366f842a4a9a5816ef4053a6e579a3048aa7ad1df34fadc02c5b77"
+    ],
+    "audio/s1_b.wav": [
+      13372,
+      "a7f42a9dbf389e3c307617d673bca3133ee0f91adbf2c3f52153b8b2517a74c9"
+    ],
+    "audio/s1_c.wav": [
+      7484,
+      "8749daade31b99096b8093665d247ca8f817cf7463eae5bcfae93d29e9a9a4ed"
+    ],
+    "audio/s1_c1.wav": [
+      26172,
+      "5b27986c83a3a388fe52f991729eb4b5085b3a93bca1f10ed4f50707f66df6b9"
+    ],
+    "audio/s1_d.wav": [
+      15932,
+      "6d1aa3b902d0b59b2c6cbf3150fdd75b2f26686569d17ea8b52cb6312e3971c7"
+    ],
+    "audio/s1_e.wav": [
+      19772,
+      "5006c1dd6823de303599f8fb6634f5d5d0af81cdce3ce3643ee9cb7169036e40"
+    ],
+    "audio/s1_f.wav": [
+      11580,
+      "3d281b3d36f0269c4affa42b939341b714db72eac1975110f7f1f261cca505af"
+    ],
+    "audio/s1_g.wav": [
+      24380,
+      "0f76b965ded8b2453a62694fef4d61af39281ad94c89bbe26dac7e10c2ac6e52"
+    ],
+    "audio/s1_h.wav": [
+      65092,
+      "185055d021661e841e63a13b7940a1a65779dc23fc05da736a4e69d33a1054ce"
+    ],
+    "audio/s1_i.wav": [
+      5180,
+      "d1d23f53e51b24f3c7fbf3e6bae9c02a2ee77e3e7fa2d873765bad908d814ef2"
+    ],
+    "audio/s1_j.wav": [
+      13884,
+      "cddf7c1e0efbae9a084e27eb8578f3a5cb3cd5754e71b3bebb74319b49e3ece3"
+    ],
+    "audio/s1_k.wav": [
+      32060,
+      "6e37ee3b52a77f75601bf0fd59e7e57d7970013c3a80facfc74302aa84c50f38"
+    ],
+    "audio/s1_l.wav": [
+      16444,
+      "38b896a842fd5dccf4b6bd319f6c137163624c4b472b4ccdd361b88a563556a3"
+    ],
+    "audio/s1_pf.mp3": [
+      722361,
+      "7abdf033a007e4a55b38c57f6d7f917a5ce5c4da0fab131e9c8f287df63c74ee"
+    ],
+    "audio/s2_ctg.mp3": [
+      640024,
+      "05136f8644c42a612a75710f89ec5786e9b473cc68a44cd52018e62103a5c5a4"
+    ],
+    "audio/s2_ctg2.mp3": [
+      643367,
+      "38a2b7618df02020687f67d934c04c201416abf461156b9927e967bc402f5023"
+    ],
+    "audio/s3_a.wav": [
+      20284,
+      "df01a18d6745ef087d24c19b555c53285a1730b4a467929d86b4527056814b6d"
+    ],
+    "audio/s3_b.wav": [
+      77440,
+      "cb9b9b44d37061d9f0f6d4161a87bdffb0b97ffae6b6b4e343cae96993f4d4ac"
+    ],
+    "audio/s3_rtc.mp3": [
+      641695,
+      "0e26a695c81fcd5062054bd7d60b7dfc2a1c187fb1e1602ecba71aeb24ccee3a"
+    ],
+    "audio/s4_bdba.mp3": [
+      285594,
+      "c04466712b31bea1f2dda754fda872d43c9e413007822f45f30448d241cf1f38"
+    ],
+    "audio/s4_bdbb.mp3": [
+      264278,
+      "26f74470a291619dc8cd547fddd9093562296049838fc6bc601f24970bc63584"
+    ],
+    "audio/s4_bdbd.mp3": [
+      540549,
+      "29e1211720196056f86751d162a93045a34825b0111ac7da0c124529594fb08c"
+    ],
+    "audio/s5_lrq.mp3": [
+      449434,
+      "087d121c7685c9b246c5e247a7359364c65fab1ce7abb42ad6668afe57438709"
+    ],
+    "audio/s5_lrqb.mp3": [
+      641695,
+      "8455cf7aa506535c0da7bf9a75cc15cd29e74af47ec94f41d30dae11c795cdfc"
+    ],
+    "audio/s5_lrqc.mp3": [
+      481617,
+      "50f41ccbaac8e895147d538a3354d790479f6548b4ce3728c21c682ae9ddc45a"
+    ],
+    "audio/sfx.RAW": [
+      80849468,
+      "676cad4ec396249db93a20de77d099f7a7612f22333ab0ec270c99e78fb216f9"
+    ],
+    "audio/sfx.SDT": [
+      60640,
+      "e228217c8c6a9dcf73b4db35190b274cd8b32befa8c97b6120d799b2b400af3c"
+    ],
+    "audio/t1_tol.mp3": [
+      534698,
+      "371a85e94b82ff90ec8d904723ccc4b2b8133ff03581820ee1b6cd8cb8b261fc"
+    ],
+    "audio/t2_tpu.mp3": [
+      358319,
+      "3644e63ae57b365808a88b4391aa74647cbe1a6eaf809754e6addf508f6cd821"
+    ],
+    "audio/t3_a.wav": [
+      3388,
+      "f6b914077406da056033deabae44038ca45f51f09c40726093ad613adfa30ffc"
+    ],
+    "audio/t3_b.wav": [
+      5180,
+      "ee4468f2a4ce53e7881f9e72b03e97166b51c05278a69749bb292de8ead86c6b"
+    ],
+    "audio/t3_c.wav": [
+      6204,
+      "40225425d77b76d6f4ef7944e4c1b9678c0e0d81d937c3e071b2b7769c84e4db"
+    ],
+    "audio/t3_mas.mp3": [
+      337839,
+      "95a81f00875d808923d4423f1cd0940f3bd0471507cc62568b7a474e66993975"
+    ],
+    "audio/t4_a.wav": [
+      67586,
+      "57d45e8da7dc6bf00675d6385f7240597c4fcfcfcfaa3b375e8c3deaf0c3ed6c"
+    ],
+    "audio/t4_tat.mp3": [
+      395517,
+      "d879d480e4f459145eb42856726eaf407e586e39fe4ff0d8789a810b2ac74d01"
+    ],
+    "audio/t5_bf.mp3": [
+      461973,
+      "4f77e786464861cfccdf475b22488e862450ec794b84bd70da4da03f5f49ca04"
+    ],
+    "audio/yd2_ass.wav": [
+      19516,
+      "98ed0be4c2b5c04a75b773696076ca0884dbc65da4140139ce049c5e0bc676b9"
+    ],
+    "audio/yd2_b.wav": [
+      30012,
+      "3b43020958280b139c147073a71c931224e938f3b262ee10959abcf431627b91"
+    ],
+    "audio/yd2_c.wav": [
+      12348,
+      "bd84f0e868754a890d0693d0967adffe557cd3538808403ce10e9cf76876f27f"
+    ],
+    "audio/yd2_c1.wav": [
+      6716,
+      "e5a62a51e74706e35dc82f2d3aa1da7b29858a6a5fd3cb3cdd5687277fb0f959"
+    ],
+    "audio/yd2_d.wav": [
+      19004,
+      "49cfcf9852e329784d9abb0d49e71a416446817e834a12e39099bc004e185486"
+    ],
+    "audio/yd2_e.wav": [
+      17468,
+      "99707d8bb2175930c76d8b4d4e57f015c5327ef4415689d536272ae5137c965d"
+    ],
+    "audio/yd2_f.wav": [
+      20540,
+      "6690fcf2f929bfacc46a3c43b58d4b852bbdcd0bd872dcdb6ca3711281c3b306"
+    ],
+    "audio/yd2_g.wav": [
+      18492,
+      "babb21aa67725263d30ff13680ac96162198bce99851725b50eba324f7930d61"
+    ],
+    "audio/yd2_h.wav": [
+      26428,
+      "0f5a248d6e64ed3ed54a31b886a5595fe7dac74605cfbe5d12a43eedb232b3ff"
+    ],
+    "audio/yd2_ok.wav": [
+      34364,
+      "d09bdc779cf7164aef2d38e93a913bc95f85e569bef3665a7c5ac80814deeb21"
+    ],
+    "audio/yd_ph1.mp3": [
+      431880,
+      "d8e711b3343d757fa442210680306c43b85f7c02457dfbdaf50e920792aa27e7"
+    ],
+    "audio/yd_ph2.mp3": [
+      250068,
+      "724e4d01dbb3bbfbbb801b2fb9c31f6205f0f6fcf21a360d72b998f515750991"
+    ],
+    "audio/yd_ph3.mp3": [
+      349960,
+      "b952bde269fe6a628f16674af3da3346975e6a0767847ffcd7b4035ee301f843"
+    ],
+    "audio/yd_ph4.mp3": [
+      167312,
+      "6f5e62a78f8efd66e7687c89e6218f65f251e0f615e9d9c27e87f5fb09e024b5"
+    ],
+    "data/CAPS.DAT": [
+      16,
+      "e8b1fbb37bf92662bc4474894b30c2bf8553b0e6a6635cbdd158e012f279b56b"
+    ],
+    "data/CULLZONE.DAT": [
+      158124,
+      "356c110f34804b0d1f438ec7e4d937e61f3d10e8e0149050ec276a6ecd1f8580"
+    ],
+    "data/animviewer.dat": [
+      404,
+      "f1c92ab018de7bce7c72cc8380f36a0c38c7f5357979719861aad0f464f517b5"
+    ],
+    "data/carcols.dat": [
+      5945,
+      "5d4e036d82c8a9e72ebd28f3c8bdb397be135cc329b91795f73b8a024fad7aac"
+    ],
+    "data/default.dat": [
+      615,
+      "670644499c119b6e999076f1584ec1e5bf8c0645bfd6425623dff90327caa495"
+    ],
+    "data/default.ide": [
+      11723,
+      "a0de7cf099779858b0a52968e9d687c3fdec91029c6b6ed0d76a2db6e45ed7e8"
+    ],
+    "data/fistfite.dat": [
+      1268,
+      "181be14b914769a70e536661d37692e533a0b91d1b88ffb7aa3249addd10b162"
+    ],
+    "data/gta3.dat": [
+      2010,
+      "226229f1f82f5e6bc98792d4e23756d7ea293540aa851462ca77490599c89764"
+    ],
+    "data/gta3.zon": [
+      2968,
+      "ddbbb4d684d6a6daf68ee5eafc0f87b2479b59e73cd8f40f1522e40c142c5ead"
+    ],
+    "data/handling.cfg": [
+      11596,
+      "edb090005461c04776a72bbab2108ca9452a3ea36d56322b0e7a40b09439428a"
+    ],
+    "data/main.scm": [
+      606553,
+      "e4f809e770418842565c86d133edf88f42c85d61a4825d1322cd70c584d17e96"
+    ],
+    "data/map.zon": [
+      1700,
+      "10b0edb6e74f2ffdc55fb044d5749a0b0e1dbff2e983035deaf4e46de1acb3f1"
+    ],
+    "data/maps/comNbtm.ipl": [
+      68659,
+      "d3ea586344f2c74ada8ba9076c7c1fa74de4b9bcd48f63ba90491c39e9fc6286"
+    ],
+    "data/maps/comNtop.ipl": [
+      81430,
+      "f80d9995fb3304b0585ef43c16bda5563aa3d2b9181dec1cc0c6c966275f5de1"
+    ],
+    "data/maps/comSE.ipl": [
+      43025,
+      "b3d74956cde01c1949609f38ba671aba01b35b73efec28746aa6f3d938a01a67"
+    ],
+    "data/maps/comSW.ipl": [
+      60424,
+      "e860a948c8f473a6c3b52f297cfa6e52037b88a29841e721844a37694225113a"
+    ],
+    "data/maps/comnbtm/comNbtm.col": [
+      318036,
+      "ce482de7ce305380e61bc1df234e9d73ae7eeb838685c935aa3fbf8635443541"
+    ],
+    "data/maps/comnbtm/comNbtm.ipl": [
+      68733,
+      "5b40564f0e41e816dbfb78dfc6ab3d63206f2e0dd6bca48bc16ad80d24b0fc0a"
+    ],
+    "data/maps/comnbtm/comnbtm.ide": [
+      36174,
+      "d942dc54a195b67e9217687f7837dcb0e025244693ebcae21a51af2f28481b65"
+    ],
+    "data/maps/comntop/comNtop.col": [
+      260108,
+      "643c0b6b9b71ee0394c0d547fecab1c06d88ba3f5dc4f50f5eef53c54364f9dd"
+    ],
+    "data/maps/comntop/comNtop.ipl": [
+      81664,
+      "dc4f41787d84508068f91c60edf0585b2d3333401c84d4b2bf2aea9c1e03d2c7"
+    ],
+    "data/maps/comntop/comntop.ide": [
+      25480,
+      "63df66009c5868f0336689cebb877aedf59e8b0b1519945a90f530a741383abf"
+    ],
+    "data/maps/comroad/comroad.col": [
+      156760,
+      "ddc37c5d78e144ab180d50c733adc8f474f3f3e9837fe77216e3671be4464c97"
+    ],
+    "data/maps/comroad/comroad.ide": [
+      86552,
+      "f4907e61cc5e0bbedd7f42b044c1eccfa8160300caf2b0a275b6e993d094c764"
+    ],
+    "data/maps/comroad/comroad.ipl": [
+      8577,
+      "70e6a1b00b409ddafcbb82b35bcb179def16f1b348e9ec0a0f61dfcda43a58d9"
+    ],
+    "data/maps/comse/comSE.col": [
+      171324,
+      "c5862a9feb1ef80dae4195006b77eb2e77b9f84b03803f91f219ba6f30459752"
+    ],
+    "data/maps/comse/comSE.ipl": [
+      43035,
+      "89184f15ef8fcb78afdc8eb0cb2fe211f75373c8bf13ae8b6953b483a43d5e61"
+    ],
+    "data/maps/comse/comse.ide": [
+      29074,
+      "37fc3aff6c03ad74b24ab8c4f452887a11d47e6201aada5ec2eb00195c90a9f1"
+    ],
+    "data/maps/comsw/comSW.col": [
+      217676,
+      "fae933de109e8c3875203c7f872941bf9c9320c521e3a12eea55ea1acf757467"
+    ],
+    "data/maps/comsw/comSW.ipl": [
+      60434,
+      "ecdb2c8b3160711546da881f3ee87990426f67c3acb3548c2fa51b48b3b441bb"
+    ],
+    "data/maps/comsw/comsw.ide": [
+      30841,
+      "a92d89dbec7b9a285a73b687ff7a0fb5f319c6a1059549071cda8df0768d4c67"
+    ],
+    "data/maps/cull.ipl": [
+      66906,
+      "9973ffa8577de83a153f105743ee9dc1f8c1af5703618c090829439d45f2c444"
+    ],
+    "data/maps/generic.ide": [
+      82776,
+      "379eb3c1e61be9ebcb8cd4478d149081f85c43da2cc1c8d76eb3220e3a561003"
+    ],
+    "data/maps/gta3.IDE": [
+      613068,
+      "7685651084b62840910616a9240d885f3d4ca246730503068eaddfaec29255b2"
+    ],
+    "data/maps/indroads/indroads.col": [
+      157068,
+      "d71ff04083166f97aea1156026f65af64918bcf19b6c8fc94c9c9646fe94070c"
+    ],
+    "data/maps/indroads/indroads.ide": [
+      86174,
+      "df859d5b40d3dfb2d2cc685db6dd426f17683b0098c5e1e6af3e3129a5a9949e"
+    ],
+    "data/maps/indroads/indroads.ipl": [
+      8564,
+      "df00697f88125509e0ff6eb11f82fcbafe9721071106b23378483ea44a23a22b"
+    ],
+    "data/maps/industNE.ipl": [
+      41469,
+      "f3fd9e32096fe6cc076f4113a17c947470f565141171b5fe0a445a600accb2af"
+    ],
+    "data/maps/industNW.ipl": [
+      53496,
+      "bd2ad55cf035e567b3c792e0009b566bc64ef0d2ad15b26995704021fa912e39"
+    ],
+    "data/maps/industSE.ipl": [
+      54896,
+      "cffc8f4f88d45d2cb8621f53091a4123bafb4b255aa8e2e642ced8d8c3745c6a"
+    ],
+    "data/maps/industSW.ipl": [
+      50418,
+      "905ae057d8cd95089a30e89a0117422fdb5f26eee54a9501f097f99eb942d552"
+    ],
+    "data/maps/industne/industNE.col": [
+      248400,
+      "d75b5fd069052564f22eca932766d0ca195a597e2438cde900c1224fa1b9ccbf"
+    ],
+    "data/maps/industne/industNE.ipl": [
+      41297,
+      "ef41130becc1b3fb600f2301f8d9619ce7d0c30658c8161fb3bf072c83b6a20a"
+    ],
+    "data/maps/industne/industne.ide": [
+      8670,
+      "a9735cea979f5ec511ffe21d16f8fe2554e6168ac22ba8d80bfac2d83e3f9d48"
+    ],
+    "data/maps/industnw/industNW.col": [
+      163704,
+      "928560ef3a936e26dc60ac93d2b2c1059256cd33aaecbb6265c31e1fbc0a2222"
+    ],
+    "data/maps/industnw/industNW.ipl": [
+      53575,
+      "cc5b7b38086513e65e17d8ef625a5e1a4977423b655e9adb0db7cb6b812f28fb"
+    ],
+    "data/maps/industnw/industnw.ide": [
+      13827,
+      "de602d99510520cbb208139ea1e09fdbc970b53987aaac43d69615a5913d8f04"
+    ],
+    "data/maps/industse/industSE.col": [
+      240564,
+      "b9a37f064b21629105d5580c3b20adff95e532101ecec77797f17ab6fbc432d6"
+    ],
+    "data/maps/industse/industSE.ipl": [
+      55181,
+      "7c012c51317d7e1305fe8bb24c62075af816ef3f6c9a9beb58d46f6e855c2ba8"
+    ],
+    "data/maps/industse/industse.ide": [
+      32659,
+      "9eeda0cf57672b4c02cb211a3380f73a65d967b9ce612ab677369dca93c1b74c"
+    ],
+    "data/maps/industsw/industSW.col": [
+      165320,
+      "5be9189682b49de6db4b489ba7871d5ef96d209d4675b6c3cf4e82eb448a6d87"
+    ],
+    "data/maps/industsw/industSW.ipl": [
+      50430,
+      "cac6c6117a6bb73654d42643b9e81ae89278ce82dca52acd626565229e8bbbd1"
+    ],
+    "data/maps/industsw/industsw.ide": [
+      22576,
+      "3b7ca277929cb6f788b0cc4973ee7c09ff49fadacb0ec5aba14e6e9c2f524c17"
+    ],
+    "data/maps/landne/landne.col": [
+      464528,
+      "63ad6b6c307825152cc987998afda2b90e81ad08761b1e2daa119dcec848cf66"
+    ],
+    "data/maps/landne/landne.ide": [
+      24669,
+      "1fc8101b217540566498f06be65c4e0ad42a06edb42743c23b578c6e99d76dc2"
+    ],
+    "data/maps/landne/landne.ipl": [
+      72223,
+      "8e5479895047d275869f47235ba217237a09dab7cdc5c4de949ec25238472767"
+    ],
+    "data/maps/landsw/landsw.col": [
+      448432,
+      "f4d6ca494bd2f28862b73e0094a84daee969aa6e838e9c611ec5f8a42c7f081a"
+    ],
+    "data/maps/landsw/landsw.ide": [
+      55543,
+      "919bd071b3abf961d47947ad99757f25551c1a06c31b53b83c4af7e28d4038ee"
+    ],
+    "data/maps/landsw/landsw.ipl": [
+      95277,
+      "04d56e1315be26802dceff8ef137fc139934f04890c0c7f323f6473c71a67568"
+    ],
+    "data/maps/making/making.col": [
+      19600,
+      "3e2d7a3fb820678e34209981e64bfcd09f08f96e8f31ec77edb513eb54f8d4d3"
+    ],
+    "data/maps/making/making.ide": [
+      2761,
+      "797845ab999155ef28a06bbc7e26031a26873f0581672b4abfada56b2921f1f7"
+    ],
+    "data/maps/making/making.ipl": [
+      2812,
+      "7e60e558648b96c830f87cf4693d943e7697a4732411559f49836a70ed03c39d"
+    ],
+    "data/maps/overview.ipl": [
+      7142,
+      "e49b5acd090258344df0405eccc0c51ca97cfbd5b622b53d1ad45a67d55d9ea4"
+    ],
+    "data/maps/props.IPL": [
+      37166,
+      "6d3896df9243901a18c9d32cb2b489d94a542e7840e98484b1ace1172a006098"
+    ],
+    "data/maps/subroads/subroads.col": [
+      169876,
+      "855fb708ad42b7c3bc1b8c4d99b05f2fb574b6e31e545d1cd9bccfa987fe6dfb"
+    ],
+    "data/maps/subroads/subroads.ide": [
+      70990,
+      "337577100d3343fa7f9f637f5994a4c0f7c58950831e67a704dc8ae31c155ffb"
+    ],
+    "data/maps/subroads/subroads.ipl": [
+      8098,
+      "fe42ef06229748a0ca762dbcb83c010450b5d0c7bce89fe6e6ddbde68e8f0419"
+    ],
+    "data/maps/suburbne.ipl": [
+      72145,
+      "038219203382a1e301682457477d84d1c7080cc53dfc9ba082efe681d83804e1"
+    ],
+    "data/maps/suburbsw.ipl": [
+      94839,
+      "0e3667cc057c30e57cfae8c11982100f4ad055087c713a69c330e2ade1e2c1be"
+    ],
+    "data/maps/temppart/temppart.col": [
+      59960,
+      "e3198daa91906344e1286e0750c0468453308508693e6010db619ae454f82c75"
+    ],
+    "data/maps/temppart/temppart.ide": [
+      5936,
+      "d5969a7bb3c0076b5b07f58057b4afb204b7ccc6b09901f94aa3af6c72ca58b9"
+    ],
+    "data/maps/temppart/temppart.ipl": [
+      8546,
+      "69bedcbafaf79d87e12f5ae3c460f1eb5838e7b55d8e158388284267182ddc43"
+    ],
+    "data/object.dat": [
+      14585,
+      "1d9dd1f139637675abc82cb64015fb01e8d13350abaa5f406637daf04f6fce4a"
+    ],
+    "data/particle.cfg": [
+      23574,
+      "e9dbaf53033287cdaa6322ddf093bf67d9c40056c7062742af4b11572dc91153"
+    ],
+    "data/paths/CHASE0.DAT": [
+      151200,
+      "40644badf405dd5437ef500f42d5fb99b07c47f8aa7166d4121ac6e4b7d27289"
+    ],
+    "data/paths/CHASE1.DAT": [
+      151200,
+      "83590385c786ad0f9a8cf393fd0424a1b71db8d304b404f9d534d97fa3a855ad"
+    ],
+    "data/paths/CHASE10.DAT": [
+      67200,
+      "e48add73a3a7b3eb4eb31d04cabdb691164ada9e66110158958b9b8a79ab8abb"
+    ],
+    "data/paths/CHASE11.DAT": [
+      67200,
+      "b6842303a896b471f928fc6dc2df29350ce8ccb773169d43f29dde20448c9daf"
+    ],
+    "data/paths/CHASE14.DAT": [
+      67200,
+      "b7ca0757dd2fa631ad734d9e987166f5ecdec718d9ae7ed85d2955feb24850ff"
+    ],
+    "data/paths/CHASE16.DAT": [
+      67200,
+      "2a190868d2ae8c3dc39c064737fa2ae302b13edde94bddd39a970f9481f53eb8"
+    ],
+    "data/paths/CHASE18.DAT": [
+      67200,
+      "74da778ffeb8252a1ed6868eb43d7ab634acf7a7a39307cea868132699d78958"
+    ],
+    "data/paths/CHASE19.DAT": [
+      67200,
+      "3492d7afba8fb4755b9c445b92bf743c6ee7d84c5ba98d82eed9ff102473d25a"
+    ],
+    "data/paths/CHASE2.DAT": [
+      151200,
+      "5c80e61aa681c0412ab0d45d9ca2cb851593882908e75e335c84913ca9f1c472"
+    ],
+    "data/paths/CHASE3.DAT": [
+      151200,
+      "e255e2d98639db328beea85ebe2b71234f5f0889a5c7d2337dd5974e618990f6"
+    ],
+    "data/paths/CHASE4.DAT": [
+      67200,
+      "9c94608215eed91e2446292a34db3827284467c1d2cb838768213e25df77b631"
+    ],
+    "data/paths/CHASE5.DAT": [
+      67200,
+      "5969d87d41f4b2cf631f9158847f09dbc58d6b92b625f9b9b02215d5ba1ff15b"
+    ],
+    "data/paths/CHASE6.DAT": [
+      67200,
+      "3b1629cfc8c1dc3a1d4cb89f764951cb58a8cf3df27f5f0d2807b2488863384d"
+    ],
+    "data/paths/CHASE7.DAT": [
+      67200,
+      "78794fe957cc71edea5658a2d373ae9f05462a712f95c1c3b9dfc783c009837e"
+    ],
+    "data/paths/flight.dat": [
+      2746,
+      "dcf67a5e1be7c612d0fc83cdadffcd4743069a831dc4c009e7e20fbcc06287c3"
+    ],
+    "data/paths/flight2.dat": [
+      1114,
+      "df00ed869cda922cabe1769d0d3d583e334b8a5ce9d4defe08f4cc49dfd4722f"
+    ],
+    "data/paths/flight3.dat": [
+      1170,
+      "d280530ff9088bf10c1c0b2c171720361a88f80bb38e3d1a0c5d15b94088412c"
+    ],
+    "data/paths/flight4.dat": [
+      3489,
+      "317211a9a9452d830c8d2433fcc7712ef075c5a7a9eb7f784208ec1714fc0e90"
+    ],
+    "data/paths/tracks.dat": [
+      4330,
+      "37d63a3a1fb0393c0541eca416d45bc6f0757c58fe12b8e09106fa07696efe03"
+    ],
+    "data/paths/tracks2.dat": [
+      15023,
+      "2e260ec54ec7053ab0533885e916460d3f2b64d1e40e2ec4002658b9a3ca41a4"
+    ],
+    "data/ped.dat": [
+      2067,
+      "9d4c43908d78f503805799dc5cf160b0920ba0c313a05b704434d773dc8a7265"
+    ],
+    "data/pedgrp.dat": [
+      3223,
+      "45177ec3889dcacfed3460cc494a6cb8cee8ea3b5e723ed423db2908d8630a6e"
+    ],
+    "data/pedstats.dat": [
+      2976,
+      "84124e3e625f381910ac1040d2648fe9fab72f1ab5a7d5044a9954460d7c3642"
+    ],
+    "data/surface.dat": [
+      487,
+      "d58fa4980573a1f0750df2a05ef091cbbac4c77ed073c4c6917d67ceb2b6fe7a"
+    ],
+    "data/timecyc.dat": [
+      22216,
+      "1dfcf54f387ff31347ba996f4b91a912f83f2377c0bb969a55a4d7857637891e"
+    ],
+    "data/train.dat": [
+      2476,
+      "53f0b4b2c01a82522d37a3e3d09e14217bca2d91ced525b45bf9fabfd1a1bfb0"
+    ],
+    "data/train2.dat": [
+      4232,
+      "0dd3a51310bbaf649de2a97267d27d6ce8fa9e3930139fa1fdafdf5b8db9bea6"
+    ],
+    "data/water.dat": [
+      2639,
+      "57a286ea1ff026e45caf358280b53b644efbe2e8f99e46450b00f745a4762427"
+    ],
+    "data/waterpro.dat": [
+      21444,
+      "4db7620ed9b012ca0472e593dc7580b3d34c41efddddb8989e34574783d2095c"
+    ],
+    "data/weapon.dat": [
+      2956,
+      "4bc124b76a1d0ea99e3a7f2ef74f6abc371c9a4f2298916002914e85797f070c"
+    ],
+    "models/Coll/commer.col": [
+      1123328,
+      "8fac1060883321fb60b3555a3b4b34172cd77f3b0d3d33a991b5f01dc67852a3"
+    ],
+    "models/Coll/generic.col": [
+      350988,
+      "9064da8e0047277b646edbc0e2aebd1a74231c08f3faba82edf6fdb5c2d50393"
+    ],
+    "models/Coll/indust.col": [
+      1053928,
+      "33c8f36b79d07b1bfa65593d6acb7f1bfec75209ff260dd5d80953dffb7b4c4d"
+    ],
+    "models/Coll/peds.col": [
+      21477,
+      "d6faa88b9227e6f6fe286f69cfd8d7348229bda267b21125b7daea4d3dd23d10"
+    ],
+    "models/Coll/suburb.col": [
+      1082000,
+      "f87e97cb23e08454070398823e9d962b085839bb5a35f5b1d4d720dbd1118bce"
+    ],
+    "models/Coll/vehicles.col": [
+      56412,
+      "a26bd18eb3e1e0fc90462d97514c8ad14fc85a64882b73d19f6a50ac24a71599"
+    ],
+    "models/Coll/weapons.col": [
+      1908,
+      "55bcc617eb60d44260027ed3df1ef9d4d9972ffefef2325e499ec462f20d55e1"
+    ],
+    "models/Generic/air_vlo.DFF": [
+      7008,
+      "e4206f70d92b8b7f6352f17d4bc4a437f210312bb951e112b9bf3fe5345557dd"
+    ],
+    "models/Generic/arrow.DFF": [
+      4849,
+      "cfc1bd58828c675b5c428141b4e0eb18f9590c6b2d4b09446830401d253c7768"
+    ],
+    "models/Generic/loplyguy.dff": [
+      18728,
+      "955d88d64053a100026f47859e076ab5b11b1e7ed2e3041897a9be8434d381cd"
+    ],
+    "models/Generic/peds.dff": [
+      1106273,
+      "53b9d52cc402b4df35dacaf8573eead22cc64c3069f923d10edb76437990091d"
+    ],
+    "models/Generic/player.bmp": [
+      196662,
+      "94d230e38345c5a4e7ac654f3f934c4863f8ac0a9835922e9abc4626146b712a"
+    ],
+    "models/Generic/qsphere.DFF": [
+      5171,
+      "37d1e5fd966fc4b265a87cfb2e9be84972bff9c9ab55ce164760562bf69b0700"
+    ],
+    "models/Generic/sphere.DFF": [
+      21582,
+      "39765595cbb8d5c96fcea4d690ea82d8e73d72025a35f4e7735f08aa514ce204"
+    ],
+    "models/Generic/weapons.dff": [
+      164899,
+      "ba6ab3d335450a5c86729940b0cf0682a885ba998656fec5b0bcb820d391dc12"
+    ],
+    "models/Generic/wheels.DFF": [
+      85410,
+      "879092dc7944f760364cf8c50aa71519a3d72e8fba1f8032e4ade86d232f8cbb"
+    ],
+    "models/Generic/zonecyla.DFF": [
+      1540,
+      "58b1c5fceddf54fc17fbb75eee71ff3e8dafae15946a76e940ec2c94ba43d024"
+    ],
+    "models/Generic/zonecylb.DFF": [
+      2260,
+      "84fbaa94b224107554b26bf672ff8c5bf110d0b7a06c422411c98ba9383161e4"
+    ],
+    "models/Generic/zonesphr.DFF": [
+      4336,
+      "4871774f945db5e7402b6b0a3717fe9294f3f54a2afe48c5db0a57eab817753d"
+    ],
+    "models/MISC.TXD": [
+      107944,
+      "fb6ebee7d6793bc4287261a2d6e0b31552c1f1563742b7ef8799a5d01134c9a6"
+    ],
+    "models/fonts.txd": [
+      1379752,
+      "d037658489b87d270c80de89d607ceaeddc0c6da28d727706b39f3aef9a6a59d"
+    ],
+    "models/frontend.txd": [
+      4888360,
+      "be4ab282e9df26df566db50bfe048b5a157a183d5e2ac4f4c95b5fb34633d2ab"
+    ],
+    "models/generic.txd": [
+      659880,
+      "70beacf76287dd3e3c63a14a21c3fd0c9d57c47f3de1a8778a43224b6799e7a7"
+    ],
+    "models/gta3.dir": [
+      123392,
+      "773b90354a7cce1af62b490fe778254f10b2b4b7a743a42909ed51862d54d987"
+    ],
+    "models/gta3.img": [
+      170891264,
+      "d0195989d780a021698523da296822d59cbb8b3ea45c639c3e8f5334de6eec25"
+    ],
+    "models/hud.txd": [
+      171816,
+      "ae8b151367929a3ae809bb54dead099a29c181fc3aa8aac1a2d5f0a33d4520d4"
+    ],
+    "models/menu.txd": [
+      7884200,
+      "5e20cf54cf569421f75e0896dee3da6e4ec00f905527d794b9d393e371afbc3f"
+    ],
+    "models/particle.txd": [
+      464040,
+      "f221a92be5a5c2c21cbfaa31dcbd52afe6dd236e1ddae059fca4eb5b3ced169e"
+    ],
+    "models/txd.dir": [
+      22944,
+      "6e693a560fd953730b9f36679369999dd7a4f56c01197b3a600ea7d234e6135c"
+    ],
+    "models/txd.img": [
+      331290624,
+      "6f16b5ec03ba2e11f5f5417615390c6464f595fedd638ae2d7145aa893fc741c"
+    ],
+    "movies/GTAtitles.mpg": [
+      16207876,
+      "aefb2d466bd9572963879b4b2a1a95f0f721097efd0efef5530f1fce76da6192"
+    ],
+    "movies/GTAtitlesGER.mpg": [
+      16207876,
+      "d085d75b268d35092d72ddf92d949c19d25d448bae73f24d8f63f19576e80e43"
+    ],
+    "movies/Logo.mpg": [
+      6428676,
+      "fb8f08eeae4a1cf4ff05f31a7e6b2959eea80fb2f583554d2b7c2142acd11665"
+    ],
+    "mp3/MP3Report.txt": [
+      127,
+      "bb594ad4f50838b42227520a976eebd061ecf5c8d620e3af2871a5995cdd75e1"
+    ],
+    "skins/playa2.bmp": [
+      66612,
+      "f17d5e83be79cdbd88ee22347d06c4e7c24e9ab8d35b65e1094a188b4102b50f"
+    ],
+    "skins/player.bmp": [
+      196662,
+      "94d230e38345c5a4e7ac654f3f934c4863f8ac0a9835922e9abc4626146b712a"
+    ],
+    "txd/LOADSC0.TXD": [
+      263336,
+      "9d96413020c7f31f1841b7e004376477bc4129017a4519162d5de84ac411933d"
+    ],
+    "txd/LOADSC1.TXD": [
+      263336,
+      "5a8623024fc8ae5b3abe314e554a00ecfc4e1f79ad06b90991524c5f44cde238"
+    ],
+    "txd/LOADSC10.TXD": [
+      263336,
+      "50c08bfabe25ab3ca49cfd94d96538c7ea63950ab116b53a5976a0d89130bf58"
+    ],
+    "txd/LOADSC11.TXD": [
+      263336,
+      "ae44089800bf8809ad93c1ff15a379887e6369f0d85e013280ceafba1d329b15"
+    ],
+    "txd/LOADSC12.TXD": [
+      263336,
+      "6ec38ae0b2d0cb0e0bb0fddfb364c3f9ba7e3ca524d04b5f9a199e5b9dccdaa7"
+    ],
+    "txd/LOADSC13.TXD": [
+      263336,
+      "c6fb2ba11fdae5871ad031ff8b625a119d5433a65e50823bb0a60a8e7a044a28"
+    ],
+    "txd/LOADSC14.TXD": [
+      263336,
+      "d8fb31e7dcbe01d815018d71ac59d2f3eea611d05a6f9b9fe15b0d17a3699027"
+    ],
+    "txd/LOADSC15.TXD": [
+      263336,
+      "89c45a37e446deafac55c6b15c3115bde685f1492e27dcda183be02ddd629acf"
+    ],
+    "txd/LOADSC16.TXD": [
+      263336,
+      "aef5aa38ed993a470699ce03eae805c326e8f28d21f913f1c926705943289ae1"
+    ],
+    "txd/LOADSC17.TXD": [
+      263336,
+      "bf444e04d4a4ffe5200e391aab7a1f26a8670dbdead64f31b8396ebb25932563"
+    ],
+    "txd/LOADSC18.TXD": [
+      263336,
+      "e05793dfd5b31db47fb2c5d4c2f001a7cdd5038572832b89454ec966dead536e"
+    ],
+    "txd/LOADSC19.TXD": [
+      263336,
+      "e8e19ee515f3435472ff8de84793e68428745f6bf3dbc8ad017c75fce5237db6"
+    ],
+    "txd/LOADSC2.TXD": [
+      263336,
+      "e48451308fe2560a2a29367184395627b6eb10df1b4f2d5dd30b4eca76819890"
+    ],
+    "txd/LOADSC20.TXD": [
+      263336,
+      "0918109d84fa614bd5ca8b81449be83348bdef462eaec408edab3fa4b953b339"
+    ],
+    "txd/LOADSC21.TXD": [
+      263336,
+      "5690b036c2cd6c3b1737c972213f0d6ea0492a0a5384d3fc139b1a6d5f66bf62"
+    ],
+    "txd/LOADSC22.TXD": [
+      263336,
+      "5dbc5f5051140f026736c6b364cdc8a870788fccdc554bb3b46065f4768d4bf6"
+    ],
+    "txd/LOADSC23.TXD": [
+      263336,
+      "c72270d3a15e4d285cd91a1353343cca81dc4393d1325e61e3ad128e0d6e6b57"
+    ],
+    "txd/LOADSC24.TXD": [
+      263336,
+      "7a7fa3e41461d330aafe3891075b1dc1f98eb96c802ed8f2a39c696695616c46"
+    ],
+    "txd/LOADSC25.TXD": [
+      263336,
+      "2bb8f449903645d5989f8672fbcfc1a4ea7efa95dfa8069308c90701dfceacd8"
+    ],
+    "txd/LOADSC3.TXD": [
+      263336,
+      "8a528caec3b2eea90427e4b99c9cc3a23f44a554e5780ad9b3297551c38ff5b3"
+    ],
+    "txd/LOADSC4.TXD": [
+      263336,
+      "59a2607b78b8cad08f129f7e2aca89bb558f4c9db0c77cece6d03f7a8ddc0bbb"
+    ],
+    "txd/LOADSC5.TXD": [
+      263336,
+      "21f45a6d8186cb4ba773e0de975e0f565cdb4c9b6615340008d701e397cd6c27"
+    ],
+    "txd/LOADSC6.TXD": [
+      263336,
+      "abdbee101792b0934a29a191c74b42bcfeeac3f26c357da1c7ed959b305f87c5"
+    ],
+    "txd/LOADSC7.TXD": [
+      263336,
+      "31f0209b528f2b623ac74edb56d726984fe552cc1a4dc3963d2f9867e860dc04"
+    ],
+    "txd/LOADSC8.TXD": [
+      263336,
+      "a73afe43797132a76451b62494d415c5d9633499a35f74f0705b2d8e59b25702"
+    ],
+    "txd/LOADSC9.TXD": [
+      263336,
+      "9b685ff8fe76bff4ffc0bc3fe61aae726bb23cbcad56eacca74a8b8548e3bdcb"
+    ],
+    "txd/NEWS.TXD": [
+      263336,
+      "5747c678702591f8bd383816f21f907cd96c117934791801ff7508bee8b7f7e5"
+    ],
+    "txd/SPLASH1.TXD": [
+      132264,
+      "256ab119d4559a2251c028d413ba78aab296ad6c890c73dc533fd3b1619a7ebe"
+    ],
+    "txd/SPLASH2.TXD": [
+      132264,
+      "4108809234e5f020aab5cd97f4e4d6660db98abe260c051ff60091ce372beefb"
+    ],
+    "txd/SPLASH3.TXD": [
+      132264,
+      "6d5da31f828b0cd61f83d5faeac6af594fc402f007f121caa53e2b530c2221bc"
+    ],
+    "txd/mainsc1.txd": [
+      1049768,
+      "ed2ab8b5feede658412196d7d9754e1258db8f0f2e5f581f43982c6b352494f3"
+    ],
+    "txd/mainsc2.txd": [
+      1049768,
+      "a236bc897d3b496e2871d6fd5f7cf2b0bc5708b67382254e509520bcd4743214"
+    ]
+  },
+  "engine": "re3",
+  "game": "gta3",
+  "port": {
+    "TEXT/JAPANESE.gxt": [
+      "gta3/re3-data/TEXT/JAPANESE.gxt",
+      122022,
+      "69729229841728f41d99c6b53c3fa2e2d39b67519cbc0cd1f6129c81a166ffa8"
+    ],
+    "TEXT/american.gxt": [
+      "gta3/re3-data/TEXT/american.gxt",
+      220708,
+      "dec81ab77c28174426696758fdd3e1a52005bbf1d6b7832762445780732da08d"
+    ],
+    "TEXT/english.gxt": [
+      "gta3/re3-data/TEXT/english.gxt",
+      204492,
+      "ea1a3beea18fbd59274f0519eb8d8f77e40f94b7c5134650ff300212ee371641"
+    ],
+    "TEXT/french.gxt": [
+      "gta3/re3-data/TEXT/french.gxt",
+      246682,
+      "1415d0dfca82a9e38cd33adc25a709c6e56918111b94e92d8eae253402b26006"
+    ],
+    "TEXT/german.gxt": [
+      "gta3/re3-data/TEXT/german.gxt",
+      242746,
+      "c642a5bfa4cb7aaa922d78f4cb86b263cbc3ec341ef291dab78f5c79e08d00ee"
+    ],
+    "TEXT/italian.gxt": [
+      "gta3/re3-data/TEXT/italian.gxt",
+      242116,
+      "f157dffd18b9bdbbc392a979d61d70fadd3d3efaa087fd822c35c127ae3c8e53"
+    ],
+    "TEXT/polish.gxt": [
+      "gta3/re3-data/TEXT/polish.gxt",
+      241748,
+      "ba526f6c55ed95630d379eee4fd8fd9fd4c3c2cc481aa390018e096a38bdb9bc"
+    ],
+    "TEXT/russian.gxt": [
+      "gta3/re3-data/TEXT/russian.gxt",
+      222534,
+      "366bf27a3e932dbc55361a28d2b92dc0c1165b0c1bfa606351154c0980c59874"
+    ],
+    "TEXT/spanish.gxt": [
+      "gta3/re3-data/TEXT/spanish.gxt",
+      235676,
+      "e5b8b4bc8173c3d925cf56f7f27262e4e2137b8bb23bccbfd2dad014417b5419"
+    ],
+    "data/PARTICLE.CFG": [
+      "gta3/re3-data/data/PARTICLE.CFG",
+      22656,
+      "29d1d3ff5c8bb3eb9a9c22c32e50b065c30eb9af32000db3c6a971486c9769a3"
+    ],
+    "data/main_d.scm": [
+      "gta3/re3-data/data/main_d.scm",
+      620154,
+      "ecdb029f332b1f634bda61f7add4697ce79d425e7d5f8a3d9bc3d66d0eb94a0a"
+    ],
+    "data/main_freeroam.scm": [
+      "gta3/re3-data/data/main_freeroam.scm",
+      1618,
+      "9b8b949edb00531221a09e33642e2493299482099ed4a27a8eebce423810053b"
+    ],
+    "libs/libGLdispatch.so.0": [
+      "gta3/libs/libGLdispatch.so.0",
+      1042752,
+      "1c8ab011ee154fbec9ce77a2499c708e543369d11dc8fcb8b87f57c8ca8b9121"
+    ],
+    "libs/libOpenGL.so.0": [
+      "gta3/libs/libOpenGL.so.0",
+      391408,
+      "bc4cdeedf6eb00db95c4d1962e396065b0a493f78ffc44035f88030da1291779"
+    ],
+    "models/fonts_j.txd": [
+      "gta3/re3-data/models/fonts_j.txd",
+      1052072,
+      "ca54716c29add38e053f5232d7cb80b50583a0bb5ce8d0e13c3d72078609ac9a"
+    ],
+    "models/fonts_p.txd": [
+      "gta3/re3-data/models/fonts_p.txd",
+      1379752,
+      "dea5ff954b5d3dc97faee74f719148b65f029efb9023bb9212ffa9b8ea2a6070"
+    ],
+    "models/fonts_r.txd": [
+      "gta3/re3-data/models/fonts_r.txd",
+      1379752,
+      "3c844ed8b7d35abe3a7722185876c9906d1e86c9b8bcdcfb36d7f7e46394aa1e"
+    ],
+    "models/frontend_ds3.txd": [
+      "gta3/re3-data/models/frontend_ds3.txd",
+      590632,
+      "986e80a186d67784c194b52a315e7f9b79c9821b16c073ed65db5b4b172d93d4"
+    ],
+    "models/frontend_ds4.txd": [
+      "gta3/re3-data/models/frontend_ds4.txd",
+      590632,
+      "8ddb5bbf56474b4ca531706543a3f655b2e98f40bde0f22c7c77409255d453cb"
+    ],
+    "models/frontend_nsw.txd": [
+      "gta3/re3-data/models/frontend_nsw.txd",
+      2360104,
+      "1e804c54b551df57ce0653703cd8bfa65be4f06cec173f88826dcc8b9343956d"
+    ],
+    "models/frontend_x360.txd": [
+      "gta3/re3-data/models/frontend_x360.txd",
+      590632,
+      "33a55f0f7d355be2afba0833339404ba2785fc0f61cf84814d33a5fb98353d79"
+    ],
+    "models/frontend_xone.txd": [
+      "gta3/re3-data/models/frontend_xone.txd",
+      590632,
+      "6a1680251a2586be250a1b38e43421328b1556d4b4328e4de6df333b258f3b51"
+    ],
+    "models/generic.txd": [
+      "gta3/re3-data/models/generic.txd",
+      1604112,
+      "bf36bf8cee39b3363f250ab23c214750bfc91a188a2cb0039dbe9f477dca42b2"
+    ],
+    "models/menu.txd": [
+      "gta3/re3-data/models/menu.txd",
+      10244648,
+      "1090130d4c60a0a2c98eb35e148851603d41cceaf9fba4668511b92b4f1f3921"
+    ],
+    "models/nswbtns.txd": [
+      "gta3/re3-data/models/nswbtns.txd",
+      528424,
+      "44601110b352b03db36597cbc87eff000f167011591938abb1f86181aa6cc2e8"
+    ],
+    "models/particle.txd": [
+      "gta3/re3-data/models/particle.txd",
+      414968,
+      "1df76690ac1f4704b5b65a81a38d24d0e2cdb30d5cc9a3a28db3d54f13709640"
+    ],
+    "models/ps3btns.txd": [
+      "gta3/re3-data/models/ps3btns.txd",
+      528424,
+      "34651695302a04f92de57cd1b4d2f8eabc6ad4db9c2a215a8310a60c6e59961e"
+    ],
+    "models/x360btns.txd": [
+      "gta3/re3-data/models/x360btns.txd",
+      528424,
+      "4bea0e33f6d1cc42ffa54d1a303f01500c582ee917a2c7468e9f77bf0735fa51"
+    ],
+    "neo/carTweakingTable.dat": [
+      "gta3/re3-data/neo/carTweakingTable.dat",
+      5718,
+      "6be5adf527a9d28b33206a0054ce3bd2bf3f702877ffff564384be0d0c4c9dd8"
+    ],
+    "neo/neo.txd": [
+      "gta3/re3-data/neo/neo.txd",
+      118696,
+      "8bf4061aa051832ccea034d74f57c57df1933ef7a069c446ddd682a7f7543990"
+    ],
+    "neo/rimTweakingTable.dat": [
+      "gta3/re3-data/neo/rimTweakingTable.dat",
+      5566,
+      "b84375b5c96c8078ee4df690292f4448620255fb9f9c04cc6f019d281c83427b"
+    ],
+    "neo/worldTweakingTable.dat": [
+      "gta3/re3-data/neo/worldTweakingTable.dat",
+      1113,
+      "91a029d80f67cb35035ed0777260ee0dbac50dbc7de7393370eded01654ad1e7"
+    ],
+    "re3": [
+      "gta3/re3",
+      3067136,
+      "d33f2446c4fc89f9a05c07e0dc0b60646c1115129db73cb00e33f5606feeedb0"
+    ],
+    "re3.ini": [
+      "gta3/re3.ini",
+      2423,
+      "7180b1619d6a0b63199e082295837edf0a631f134129395850d52b53cd52072d"
+    ]
+  },
+  "slug": "r36s_gta3",
+  "steam": "Grand Theft Auto 3",
+  "steam_build": "2743",
+  "title": "GTA III"
+}
