@@ -8,7 +8,7 @@
 
 [DMA Design](https://www.timeextension.com/features/the-making-of-grand-theft-auto-the-start-of-the-370-million-selling-gta-franchise) made the original Grand Theft Auto III, published by [Rockstar Games](https://store.steampowered.com/app/12100/). The player supplies the classic PC files. The [re3 project and its contributors](https://github.com/nosro1/re3) provide the engine. Its renderer uses [librw by aap and contributors](https://github.com/aap/librw).
 
-The installer verifies [PortMaster MV release 2025-10-07_1242](https://github.com/PortsMaster-MV/PortMaster-MV-New/releases/tag/2025-10-07_1242), using `gta3.zip`. The credit lines below follow the files in that exact archive.
+The [PortMaster MV source tree](https://github.com/PortsMaster-MV/PortMaster-MV-New/tree/6b01f95ab00cda379192cef71230ad75a044d3c5/ports/gta3) corresponds to [release 2025-10-07_1242](https://github.com/PortsMaster-MV/PortMaster-MV-New/releases/tag/2025-10-07_1242). The credits below follow the original `gta3.zip` package.
 
 | Source inside the archive | Credit |
 |---|---|
@@ -16,7 +16,7 @@ The installer verifies [PortMaster MV release 2025-10-07_1242](https://github.co
 | `gta3/gta3.md` | Thanks **halpz**, the **re3** project and **[Nosro1](https://github.com/nosro1/re3)** for porting. |
 | `Grand Theft Auto 3.sh` | Identifies `nosro1/re3`, branch `sdl2`, as the source of the `re3` build. |
 
-Archive SHA-256 — `bac3659249adf50616b262c879ae683c72a9fd1b006205f4bfefe0603aad0f5a`. The [installer manifest](setup/gta3.json) lists the 34 selected files with sizes and hashes. Setup reads the engine, its initial configuration, supporting data and the OpenGL dispatch libraries from this separate archive. The published R36S script contains neither the archive nor the game engine.
+Archive SHA-256 — `bac3659249adf50616b262c879ae683c72a9fd1b006205f4bfefe0603aad0f5a`. The [installer manifest](setup/gta3.json) lists the 34 selected files with sizes and hashes. The download page fetches the 34 selected files directly from the pinned source into the user's browser. It checks each SHA-256 and the assembled script. The resulting `.sh` includes the engine, initial configuration, supporting data and OpenGL dispatch libraries. The repository stores the assembly instructions, checksums and installer code. It does not mirror the port archive or engine binary. You supply the original Steam game and its audio.
 
 ### Libraries and tools
 
@@ -43,7 +43,7 @@ This repository excludes game assets and third-party game engine source. Game na
 
 Гру Grand Theft Auto III створила студія [DMA Design](https://www.timeextension.com/features/the-making-of-grand-theft-auto-the-start-of-the-370-million-selling-gta-franchise), видавець — [Rockstar Games](https://store.steampowered.com/app/12100/). Гравець надає власні класичні файли для ПК. Рушій створили [учасники проєкту re3](https://github.com/nosro1/re3). Для графіки він використовує [librw від aap та співавторів](https://github.com/aap/librw).
 
-Інсталятор перевіряє архів `gta3.zip` з [випуску PortMaster MV 2025-10-07_1242](https://github.com/PortsMaster-MV/PortMaster-MV-New/releases/tag/2025-10-07_1242). Авторство наведено за файлами саме цього архіву.
+[Вихідні файли PortMaster MV](https://github.com/PortsMaster-MV/PortMaster-MV-New/tree/6b01f95ab00cda379192cef71230ad75a044d3c5/ports/gta3) відповідають [випуску 2025-10-07_1242](https://github.com/PortsMaster-MV/PortMaster-MV-New/releases/tag/2025-10-07_1242). Авторство наведено за оригінальним пакетом `gta3.zip`.
 
 | Файл в архіві | Згадка про авторство |
 |---|---|
@@ -51,7 +51,7 @@ This repository excludes game assets and third-party game engine source. Game na
 | `gta3/gta3.md` | Зазначено подяку **halpz**, проєкту **re3** та **[Nosro1](https://github.com/nosro1/re3)** за перенесення гри. |
 | `Grand Theft Auto 3.sh` | Для збірки `re3` вказано гілку `sdl2` проєкту `nosro1/re3`. |
 
-Контрольна сума SHA-256 архіву — `bac3659249adf50616b262c879ae683c72a9fd1b006205f4bfefe0603aad0f5a`. У [списку інсталятора](setup/gta3.json) наведено перелік потрібних файлів (34), їхні розміри й контрольні суми. З окремого архіву скрипт бере рушій, початковий профіль, допоміжні дані та бібліотеки OpenGL. Самого архіву й готового рушія у файлі інсталятора немає.
+Контрольна сума SHA-256 архіву — `bac3659249adf50616b262c879ae683c72a9fd1b006205f4bfefe0603aad0f5a`. У [списку інсталятора](setup/gta3.json) наведено перелік потрібних файлів (34), їхні розміри й контрольні суми. Браузер напряму отримує потрібні файли з цієї версії PortMaster MV, перевіряє SHA-256 кожного компонента й готового скрипта. У сформованому `.sh` є рушій, початкові налаштування, допоміжні дані й бібліотеки OpenGL. Репозиторій містить код інсталятора, перелік компонентів і контрольні суми. Сам архів порту та готовий рушій у цьому репозиторії не зберігаються. Оригінальні файли гри та звук користувач бере зі своєї копії Steam.
 
 ### Бібліотеки та інструменти
 
