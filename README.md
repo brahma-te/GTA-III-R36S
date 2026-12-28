@@ -6,7 +6,15 @@
 
 Run classic **GTA III** on a 64-bit R36S using the native **re3** port and your own PC game files. One shortcut picks Vulkan when it works and falls back to OpenGL ES. You can also install two shortcuts to pick the renderer yourself.
 
-**Idea by [brahma-te](https://github.com/brahma-te). R36S installer and performance work implemented by ChatGPT (Codex). 😉** Credit for re3 and the upstream port goes to their respective developers and the PortMaster community.
+### Credits and acknowledgements
+
+**[brahma-te](https://github.com/brahma-te)** proposed this R36S setup. **ChatGPT (Codex)** implemented the installer, graphics optimizations and hotkeys. 😉
+
+- **Original game** — [DMA Design](https://www.timeextension.com/features/the-making-of-grand-theft-auto-the-start-of-the-370-million-selling-gta-franchise) developed Grand Theft Auto III. [Rockstar Games](https://store.steampowered.com/app/12100/) published it.
+- **Engine and graphics** — the re3 contributors and [aap and the librw contributors](https://github.com/aap/librw). The port notes also thank **halpz** and the re3 project.
+- **Handheld port** — the [PortMaster MV package](https://github.com/PortsMaster-MV/PortMaster-MV-New/releases/tag/2025-10-07_1242) lists **Orson** as porter. Its notes credit **[Nosro1](https://github.com/nosro1/re3)** for porting. Its launcher names the `sdl2` branch of `nosro1/re3` as the build source.
+
+See [the exact package, libraries and credits](THIRD_PARTY.md#english). This is an unofficial R36S project.
 
 ### Which copy works?
 
@@ -113,7 +121,15 @@ The longer recording (43–65 s) includes collisions and, on OpenGL ES, a failed
 
 Класична **GTA III** для 64-бітної R36S працює на рушії **re3** з твоїми файлами гри для ПК. Один ярлик сам вибирає Vulkan, а якщо він недоступний, переходить на OpenGL ES. Якщо хочеш вибирати сам, можна встановити два окремі ярлики.
 
-**Ідея — [brahma-te](https://github.com/brahma-te), реалізація інсталятора й оптимізацій для R36S — ChatGPT (Codex). 😉** Дякуємо розробникам re3, авторам порту та спільноті PortMaster.
+### Автори та подяки
+
+**[brahma-te](https://github.com/brahma-te)** запропонував ідею цього проєкту для R36S. **ChatGPT (Codex)** реалізував інсталятор, графічні оптимізації та комбінації кнопок. 😉
+
+- **Оригінальна гра** — студія [DMA Design](https://www.timeextension.com/features/the-making-of-grand-theft-auto-the-start-of-the-370-million-selling-gta-franchise) розробила Grand Theft Auto III. Видавець — [Rockstar Games](https://store.steampowered.com/app/12100/).
+- **Рушій і графіка** — команда re3, [aap і співавтори librw](https://github.com/aap/librw). В описі порту також є подяка **halpz** і проєкту re3.
+- **Порт для консолі** — у [пакеті PortMaster MV](https://github.com/PortsMaster-MV/PortMaster-MV-New/releases/tag/2025-10-07_1242) автором порту вказано **Orson**. У нотатках за перенесення гри дякують **[Nosro1](https://github.com/nosro1/re3)**. У початковому скрипті запуску вказано гілку `sdl2` проєкту `nosro1/re3`, з якої зібрано рушій.
+
+[Точний випуск, бібліотеки й автори](THIRD_PARTY.md#українська). Це неофіційний проєкт для R36S.
 
 ### Яка версія підійде
 
